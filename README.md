@@ -1,16 +1,20 @@
-### Gourab Paul
+<p>
+  <img src="https://avatars.githubusercontent.com/u/267597403?s=64" width="22" height="22" align="absmiddle" alt="Gourab Paul" />
+  &nbsp;<strong>Gourab Paul</strong>
+</p>
 
-Founder at [Kynetiq Labs](https://www.kynetiqlabs.com). Working directly with founders on brand identities, launch websites, launch films, and AI GTM infrastructure.
+Founder &amp; systems builder at <a href="https://www.kynetiqlabs.com"><img src="https://www.kynetiqlabs.com/icon-48.png" width="16" height="16" align="absmiddle" alt="Kynetiq Labs" />&nbsp;<strong>Kynetiq Labs</strong></a>.
 
-#### Selected Open Source
+I work across brand architecture, high-craft web engineering, launch films, and production AI GTM infrastructure. Most of what I publish here comes directly out of client and studio work: zero-bloat TypeScript tooling, generative UI primitives, and persistent knowledge systems.
 
-- **[ai-search-kit](https://github.com/gourab0x1/ai-search-kit):** Zero-dependency TypeScript toolkit for AI search optimization (`/llms.txt` generation, AI crawler `robots.txt` policies, XSS-safe JSON-LD schemas, and live readiness auditing).
-- **[harmonic-field](https://github.com/gourab0x1/harmonic-field):** Lightweight React + HTML5 Canvas generative wave field with pointer attraction, off-screen `IntersectionObserver` pausing, and reduced-motion support.
-
-#### Links
-
-- Studio: [kynetiqlabs.com](https://www.kynetiqlabs.com)
-- Studio playlist: [kynetiqlabs.com/studio/playlist](https://www.kynetiqlabs.com/studio/playlist)
-- Knowledge base: [kynetiqlabs.com/resources](https://www.kynetiqlabs.com/resources)
-- LinkedIn: [linkedin.com/in/gourab-paul](https://www.linkedin.com/in/gourab-paul/)
-- X: [@_paulgp](https://x.com/_paulgp)
+<p>
+  <a href="https://www.kynetiqlabs.com">kynetiqlabs.com</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.kynetiqlabs.com/resources">Resources</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.kynetiqlabs.com/studio/playlist">Studio Playlist</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://www.linkedin.com/in/gourab-paul/">LinkedIn</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://x.com/_paulgp">X</a>
+</p>
